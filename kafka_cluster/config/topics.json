@@ -1,0 +1,19 @@
+{
+  "topics": {
+    "stream_data": {
+      "partitions": 3,
+      "replication_factor": 2,
+      "description": "Primary topic for streaming dataset instances."
+    },
+    "metrics_data": {
+      "partitions": 1,
+      "replication_factor": 2,
+      "description": "Topic for publishing aggregated model performance metrics."
+    },
+    "alerts": {
+      "partitions": 1,
+      "replication_factor": 2,
+      "description": "Topic for drift detection triggers and model change notifications."
+    }
+  }
+}

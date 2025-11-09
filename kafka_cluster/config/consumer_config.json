@@ -1,0 +1,10 @@
+{
+  "bootstrap_servers": ["localhost:9092", "localhost:9093"],
+  "group_id": "automl_group",
+  "auto_offset_reset": "earliest",
+  "enable_auto_commit": true,
+  "max_poll_records": 50,
+  "fetch_max_bytes": 52428800,
+  "session_timeout_ms": 10000,
+  "value_deserializer": "json"
+}
